@@ -1,0 +1,2 @@
+"""fancontrol-gui package."""
+

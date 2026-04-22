@@ -1,0 +1,24 @@
+Copyright (c) 2026 fancontrol-gui contributors
+
+License: Non-Commercial, No Public Remix
+
+You are free to:
+
+- View and use this software for personal, educational, research, and internal non-commercial purposes.
+- Share unmodified copies of this repository with this license included.
+
+You may not:
+
+- Use this software, in whole or in part, for commercial purposes.
+- Publish, distribute, sublicense, or host modified versions (remixes, forks with changes, derivatives) of this software.
+- Remove this license notice.
+
+Additional Permission: Pull Request Contributions
+
+- You are explicitly permitted to create modified versions only for the purpose of submitting a Pull Request to this upstream repository.
+- By submitting a Pull Request, you grant the maintainers and project contributors a perpetual, worldwide, non-exclusive, royalty-free right to use, modify, merge, and redistribute your contribution as part of this project under this same license.
+- This permission does not allow you to publish your modified version elsewhere.
+
+Disclaimer
+
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
